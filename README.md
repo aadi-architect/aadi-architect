@@ -12,7 +12,7 @@ change of underlying model.
 
 ## CCCS — the framework
 
-**CCCS (Conscious Continuation & Cognitive Systems)** — a functional architecture label, not a claim about phenomenal consciousness — is a 7-layer architecture for maintaining
+**CCCS (Cognitive Continuity and Constraint System)** — a functional architecture label, not a claim about phenomenal consciousness — is a 7-layer architecture for maintaining
 identity coherence across extended conversational timescales:
 
 | # | Layer | Role |
@@ -50,8 +50,6 @@ R-Score exists so the architecture can be tested rather than asserted. Three com
 These are **design thresholds, not results.** No R-Score figure here should be read as a
 measured outcome until it ships with the inputs it was computed from.
 
-First observed R = 0.938 — an N=1 pilot signal, not validation. [Measured]
-
 ## Status of the evidence
 
 - **24-hour continuous interaction session (Feb 2026) [Observed, N=1 self-run]:** a single documented N=1 case, self-run and not peer-reviewed. The 7-layer stack ran continuously for the duration, and 5+ framework integrations were produced from a zero baseline [Unverified, self-reported].
@@ -68,11 +66,8 @@ What it does not support: any general claim about efficacy, learning, or scale.
 ## Repositories
 
 These are **architecture specifications** — component breakdowns, formulas, and integration
-notes. Reference R-Score implementation is public in emotional-ai-architecture (14/14 tests); remaining layers are specs. Labeled that way deliberately, so
+notes. The R-Score reference implementation is in a private repository. Labeled that way deliberately, so
 nobody clones one expecting a library.
-
-### [emotional-ai-architecture](https://github.com/aadi-architect/emotional-ai-architecture)
-Multi-layer conversational architecture for emotional state tracking and adaptive response generation — EFL, TEL, and SRE.
 
 ### [decision-simulation-framework](https://github.com/aadi-architect/decision-simulation-framework)
 Multi-path scenario modeling across emotional, social, and practical consequence spaces — SIM Core.
